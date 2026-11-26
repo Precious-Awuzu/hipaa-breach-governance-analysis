@@ -1,6 +1,6 @@
 # US healthcare breaches: frequency, scale and third-party exposure
 
-I used Python to examine 692 US healthcare breach filings. How often did each breach type appear, how many individuals were reported affected, and how did those figures vary when a business associate was involved?
+If a governance team ranks breaches by frequency, it sees how often each category appears. A supplier review raises a different question: how much reported exposure sits in filings that flag a business associate? I used Python to examine both measures across 692 US healthcare breach filings.
 
 Hacking/IT Incident was the most frequent category (639 filings, 92.3%). A business associate was flagged in 23.1% of filings, which accounted for 58.2% of the summed number of individuals affected. The difference between the two groups was smaller for a typical filing.
 
